@@ -486,9 +486,26 @@
     }, 520);
   }
 
+  var CHAT_READ_KEY = 'snj_chat_read_v1';
+
+  function initChatBadge() {
+    if (!chatFab) return;
+    try {
+      if (sessionStorage.getItem(CHAT_READ_KEY) === 'true') {
+        chatFab.classList.remove('has-unread');
+      } else {
+        chatFab.classList.add('has-unread');
+      }
+    } catch (e) {
+      chatFab.classList.add('has-unread');
+    }
+  }
+
   function openChat() {
     chatPanel.hidden = false;
     chatFab.setAttribute('aria-expanded', 'true');
+    chatFab.classList.remove('has-unread');
+    try { sessionStorage.setItem(CHAT_READ_KEY, 'true'); } catch (e) {}
     if (!greeted) {
       greeted = true;
       addMessage('안녕하세요! 🐾 에스앤제이 동물병원 인공지능(Q&A) 도우미입니다.<div class="chat-mute-author">질문을 입력하거나 아래 버튼을 눌러주세요.</div>', 'bot');
@@ -570,4 +587,5 @@
 
   applyState();
   bindAll();
+  initChatBadge();
 })();

@@ -269,7 +269,7 @@ html.acc-cursor * {
   z-index: 958;
   transition: transform 0.18s ease, box-shadow 0.18s ease;
 }
-.chat-fab::after {
+.chat-fab.has-unread::after {
   content: "";
   position: absolute;
   top: -2px; right: -2px;
