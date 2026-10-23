@@ -80,7 +80,10 @@
   <header role="banner">
     <div class="nav-container">
       <a href="#" class="brand-logo-area" aria-label="에스앤제이 동물병원 홈으로 이동">
-        <img src="./sj_logo.png" alt="에스앤제이 동물병원 로고" class="brand-logo-img" width="48" height="48" loading="eager" decoding="async" fetchpriority="high" />
+        <picture>
+          <source srcset="./sj_logo.webp" type="image/webp" />
+          <img src="./sj_logo.png" alt="에스앤제이 동물병원 로고" class="brand-logo-img" width="48" height="48" loading="eager" decoding="async" fetchpriority="high" />
+        </picture>
         <div class="brand-title">
           <span>에스앤제이 동물병원</span>
           <span class="sub">DR. S &amp; J ANIMAL HOSPITAL · 전문 진료센터</span>
@@ -519,7 +522,10 @@
 
           <!-- 파보겔 고화질 실물 쇼케이스 카드 -->
           <div class="parvogel-visual-card">
-            <img src="./parvogel_product.png" alt="파보겔 500ml 시린지 펌프형 정품 - 초미세 나노 몬모릴로나이트 겔" class="parvogel-showcase-img" width="105" height="120" loading="lazy" decoding="async" />
+            <picture>
+              <source srcset="./parvogel_product.webp" type="image/webp" />
+              <img src="./parvogel_product.png" alt="파보겔 500ml 시린지 펌프형 정품 - 초미세 나노 몬모릴로나이트 겔" class="parvogel-showcase-img" width="105" height="120" loading="lazy" decoding="async" />
+            </picture>
             <div class="parvogel-badges-wrap">
               <span class="parvogel-hologram-tag">🛡️ 초미세 나노 몬모릴로나이트 정품</span>
               <strong style="font-size:15px; color:#0f2b48;">파보겔 500ml 대용량 겔</strong>
@@ -723,21 +729,57 @@
       <!-- 오시는 길 (봄봄솔루션 내) -->
       <div class="info-card">
         <h3 class="info-title">
-          <span>📍</span> 오시는 길 (봄봄솔루션 내)
+          <span>📍</span> 오시는 길 &amp; 현장 진료실 위치
         </h3>
-        <div style="background: #e2e8f0; border-radius: var(--radius-md); padding: 24px; text-align: center; margin-bottom: 20px; border: 1px dashed #94a3b8;">
-          <div style="font-size: 32px; margin-bottom: 8px;">🗺️</div>
-          <strong style="font-size: 16px; color: var(--primary-900);">경기도 용인시 처인구 포곡읍 선장1로 98-8</strong>
-          <p style="font-size: 13px; color: #475569; margin-top: 6px; font-weight:700;">
-            봄봄솔루션(경매장) 경내 진입 후 봄봄솔루션내 에스앤제이 동물병원 진료실
-          </p>
+        
+        <div class="map-visual-card">
+          <div class="map-visual-header">
+            <span class="map-badge">봄봄솔루션 경매장 샵인샵</span>
+            <span class="map-parking-badge">🚗 넓은 지상 무료 주차장 완비</span>
+          </div>
+
+          <div class="map-address-box">
+            <div class="map-pin-icon" aria-hidden="true">🗺️</div>
+            <div class="map-address-text">
+              <strong id="hospitalAddressText">경기도 용인시 처인구 포곡읍 선장1로 98-8</strong>
+              <span>봄봄솔루션(강아지 경매장) 정문 진입 후 본동 1층 에스앤제이 동물병원 진료실</span>
+            </div>
+            <button type="button" class="btn-copy-addr" onclick="copyHospitalAddress()" aria-label="병원 도로명 주소 복사">
+              <span>📋</span> 주소 복사
+            </button>
+          </div>
+
+          <!-- 캠퍼스 진입 동선 가이드 (3-Step Roadmap) -->
+          <div class="map-route-roadmap">
+            <div class="route-step">
+              <span class="step-num">STEP 1</span>
+              <strong>선장1로 진입</strong>
+              <small>마성IC / 용인IC 10분</small>
+            </div>
+            <div class="route-arrow" aria-hidden="true">➔</div>
+            <div class="route-step">
+              <span class="step-num">STEP 2</span>
+              <strong>봄봄솔루션 정문</strong>
+              <small>경내 무료 주차장 주차</small>
+            </div>
+            <div class="route-arrow" aria-hidden="true">➔</div>
+            <div class="route-step highlight">
+              <span class="step-num">STEP 3</span>
+              <strong>에스앤제이 진료실</strong>
+              <small>수요일 현장 진료 &amp; 픽업</small>
+            </div>
+          </div>
         </div>
-        <div style="display: flex; gap: 10px;">
-          <a href="https://map.kakao.com/link/search/경기도 용인시 처인구 포곡읍 선장1로 98-8" target="_blank" rel="noopener noreferrer" class="btn-call" style="flex:1; justify-content: center;">
-            🗺️ 카카오맵 길찾기
+
+        <div class="map-actions-grid">
+          <a href="https://map.kakao.com/link/search/경기도 용인시 처인구 포곡읍 선장1로 98-8" target="_blank" rel="noopener noreferrer" class="btn-map-app btn-kakao">
+            <span>🗺️</span> 카카오맵 길찾기
           </a>
-          <a href="https://map.naver.com/v5/search/경기도 용인시 처인구 포곡읍 선장1로 98-8" target="_blank" rel="noopener noreferrer" class="btn-call" style="flex:1; justify-content: center;">
-            🧭 네이버 지도 보기
+          <a href="https://map.naver.com/v5/search/경기도 용인시 처인구 포곡읍 선장1로 98-8" target="_blank" rel="noopener noreferrer" class="btn-map-app btn-naver">
+            <span>🧭</span> 네이버 지도 보기
+          </a>
+          <a href="https://tmap.life/search?name=봄봄솔루션" target="_blank" rel="noopener noreferrer" class="btn-map-app btn-tmap">
+            <span>📍</span> 티맵(Tmap) 내비
           </a>
         </div>
       </div>

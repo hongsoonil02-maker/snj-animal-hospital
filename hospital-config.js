@@ -24,8 +24,8 @@ const HOSPITAL_CONFIG = {
   directorTitle: "면허 제5374호 수의사 / 소화기내과·외과 임상",
   
   // 2. 브랜딩 & 로고 이미지
-  logoImage: "./sj_logo.png",
-  qrImage: "./snj_qr_branded.png",
+  logoImage: "./sj_logo.webp",
+  qrImage: "./snj_qr_branded.webp",
   portalUrl: "https://snj-vet.com",
   ogImage: "./og-image.png", // 1200x630 SNS 미리보기 전용 (216KB 최적화)
   // 주문 전송 엔드포인트 (선택): 비워두면 로컬 저장 + 클립보드 + 전화/문자 폴백으로 완전 동작
