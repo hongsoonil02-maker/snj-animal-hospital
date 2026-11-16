@@ -717,10 +717,7 @@ function copyHospitalAddress() {
   const addr = '경기도 용인시 처인구 포곡읍 선장1로 98-8';
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(addr).then(() => {
-      alert('🏥 에스앤제이 동물병원 도로명 주소가 복사되었습니다.
-
-주소: ' + addr + '
-(네비게이션에 붙여넣기 하세요)');
+      alert('🏥 에스앤제이 동물병원 도로명 주소가 복사되었습니다.\n\n주소: ' + addr + '\n(네비게이션에 붙여넣기 하세요)');
     }).catch(() => {
       prompt('아래 주소를 복사하세요:', addr);
     });
