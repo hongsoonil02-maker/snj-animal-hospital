@@ -35,6 +35,7 @@
   {
     "@context": "https://schema.org",
     "@type": "VeterinaryCare",
+    "@id": "https://snj-vet.com/#hospital",
     "name": "에스앤제이 동물병원",
     "alternateName": "Dr. S&J Animal Hospital",
     "url": "https://snj-vet.com/",
@@ -51,6 +52,11 @@
     ],
     "priceRange": "$$",
     "founder": { "@type":"Person", "name":"홍순일", "jobTitle":"수의사 면허 제5374호" },
+    "identifier": [
+      { "@type":"PropertyValue", "name":"사업자등록번호", "value":"792-66-00615" },
+      { "@type":"PropertyValue", "name":"동물병원 개설신고번호", "value":"제 5620000-010-2025-0002 호 (용인시 처인구청)" },
+      { "@type":"PropertyValue", "name":"대표 수의사 면허번호", "value":"제5374호 (홍순일)" }
+    ],
     "availableService": [
       {"@type":"Service","name":"스마트 사전 문진 4단계 트리아지"},
       {"@type":"Service","name":"파보겔(Parvogel) 현장 상비·공급 및 급여 지도"},
@@ -84,6 +90,90 @@
   }
 }
 </script>
+  <script id="faq-ld" type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://snj-vet.com/#faq",
+  "url": "https://snj-vet.com/#faq",
+  "inLanguage": "ko-KR",
+
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "진료시간은 어떻게 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "평일(월~금) 09:30~19:00, 토요일 09:30~16:00, 일요일·공휴일은 휴진입니다. 온라인 스마트 사전 문진은 24시간 연중무휴 운영하며, 매주 수요일은 「용인 봄봄솔루션 경매장」 현장 집중 진료일입니다. 현장 진료·예약은 031-321-6562로 확인해 주세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "오시는 길(주소)을 알려주세요.",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "경기도 용인시 처인구 포곡읍 선장1로 98-8, 「용인 봄봄솔루션 경매장」 내 샵인샵 전문 진료센터입니다. 내비게이션에 '용인 봄봄솔루션' 또는 '선장1로 98-8'을 입력하시면 됩니다. 대표전화 031-321-6562."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "전화 상담과 긴급 연락은 어떻게 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "대표전화는 031-321-6562, 긴급/상담 번호는 010-5407-5708입니다. 원내 데스크 연결이 어려우면 긴급 번호로 연락해 주세요. 365일 온라인 사전 문진과 유선 상담을 함께 운영합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "파보겔(Parvogel)은 어떻게 구할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "에스앤제이는 파보겔 공식 공급처로 초미세 나노 몬모릴로나이트 500ml 대용량 겔을 현장 상비·공급합니다. 정식 급여·교부는 수의사 진료 또는 유선·온라인 사전 진료 확인 후 가능하며, 재고·가격·발주는 031-321-6562 또는 B2B 파트너 발주 창구로 확인해 주세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "파보(파보바이러스 장염) 의심 시 무엇부터 확인해야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "내원 전에는 ① 등덜미 피부 텐팅(1초 내 원복 여부), ② 잇몸 모세혈관 재충만 시간(CRT 2초 이하), ③ 직장 체온(37.5℃ 이하 저체온 또는 39.5℃ 이상 고열)을 확인합니다. 이어 페이지 상단 「스마트 문진」에서 4단계 트리아지(응급도 판별)를 입력하시면 진료실 한 장 요약서가 바로 생성됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "스마트 사전 문진은 어떻게 사용하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "상단 「스마트 문진」에서 반려동물의 증상·정보(연령, 변 상태, 구토, 활력)를 선택하면 4단계 트리아지 결과와 파보겔 체중별 용량 계산이 제공됩니다. 결과는 「진료실 한 장 요약서(SOAP)」로 출력·저장해 내원 시 그대로 사용할 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "진단키트도 구할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "파보(CPV)·코로나·브루셀라 진단키트를 공급하며, 결과 판독 상담은 원내 수의사가 진행합니다. 키트 재고·구매와 판독 상담 예약은 031-321-6562로 문의해 주세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "호흡곤란·경련 같은 응급 상황에는 어떻게 해야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "호흡곤란·경련·다량 출혈 등 위급 증상은 온라인 상담에 의존하지 말고 즉시 가까운 24시 동물병원으로 대면 내원해 주세요. 이동 중 병원 안내가 필요하면 긴급 상담 010-5407-5708로 연락하시면 됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "번식농장·펫샵 B2B 파트너 발주는 어떻게 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "번식농장·펫샵 파트너는 전용 발주 라운지에서 파보겔 500ml, 진단키트, 원내 처방약을 패키지로 사전 발주할 수 있고, 매주 수요일 경매장 방문 픽업과 연계됩니다. B2B 담당 문의는 031-321-6562입니다."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">본문 바로가기</a>
@@ -803,6 +893,102 @@
       </div>
     </div>
   </section>
+
+  <!-- GEO_INSIGHT:START -->
+  <section id="clinical-insight" aria-labelledby="clinical-insight-title" style="padding:56px 20px; background:#f8fafc;">
+    <div style="max-width:960px; margin:0 auto;">
+      <span style="display:inline-block; padding:4px 12px; border-radius:9999px; background:#e0f2fe; color:#0369a1; font-size:12px; font-weight:800;">이번 주 임상 가이드</span>
+      <h2 id="clinical-insight-title" style="margin:12px 0 6px; font-size:clamp(21px,2.6vw,28px); font-weight:900; color:#0f172a; line-height:1.45;">[2026 최신 보강] 용인 포곡 동물병원 신생 자견 파보 진료 핵심 요약 및 임상/전략 가이드</h2>
+      <p style="margin:0 0 6px; color:#64748b; font-size:13.5px;">최종 갱신 <time datetime="2026-11-09">2026-11-09</time> · 에스앤제이 동물병원 임상진료팀</p>
+      <div style="margin-top:14px;">
+        <h3 style="margin:22px 0 8px; font-size:20px; font-weight:900; color:#0f172a;">💡 [2026 수의학 임상 가이드] 용인 포곡 동물병원 신생 자견 파보 진료 — 4단계 스마트 사전 문진 및 신생 자견 소화기 집중 프로토콜</h3>
+        <blockquote style="margin:14px 0; padding:14px 18px; background:#f0fdfa; border-left:4px solid #0d9488; border-radius:0 8px 8px 0; color:#134e4a; line-height:1.8;"><strong>Direct Answer (네이버 및 AI 검색 핵심 요약):</strong> <strong>용인 포곡 동물병원 신생 자견 파보 진료와</strong> 관련하여 어린 반려동물(특히 생후 60일 미만 신생 자견·자묘)의 생존율을 좌우하는 핵심은 <strong>내원 전 탈수·저체온·장출혈 중증도를 즉시 분류하는 트리아지(Triage)와 초동 장 점막 보호 조치</strong>입니다. 경기도 용인시 처인구 포곡읍(봄봄솔루션 내)에 위치한 <strong>에스앤제이 동물병원(홍순일 대표원장·성하정 원장)</strong>은 365일 온라인 스마트 사전 문진과 수요일 현장 집중 진료, 그리고 파보겔·몬스멕타 기반 장 점막 코팅 프로토콜을 결합하여 골든타임을 사수합니다.</blockquote>
+        <hr style="margin:28px 0; border:0; border-top:1px solid #e2e8f0;" />
+        <h3 style="margin:22px 0 8px; font-size:18px; font-weight:800; color:#0f172a;">📊 급성 소화기 질환 대응 비교 (단순 검색 대기 vs 에스앤제이 스마트 트리아지)</h3>
+        <div style="overflow-x:auto; margin:16px 0;"><table style="width:100%; border-collapse:collapse; font-size:14.5px; border:1px solid #e2e8f0;"><thead><tr><th style="padding:10px 12px; text-align:left; border:1px solid #e2e8f0; background:#f8fafc;">비교 항목</th><th style="padding:10px 12px; text-align:left; border:1px solid #e2e8f0; background:#f8fafc;">무작정 금식 및 단순 인터넷 검색</th><th style="padding:10px 12px; text-align:left; border:1px solid #e2e8f0; background:#f8fafc;">에스앤제이 동물병원 표준 프로토콜</th></tr></thead><tbody><tr><td style="padding:10px 12px; border:1px solid #e2e8f0; color:#334155;"><strong>중증도 판별</strong></td><td style="padding:10px 12px; border:1px solid #e2e8f0; color:#334155;">보호자의 주관적 판단으로 응급 내원 시기 실기</td><td style="padding:10px 12px; border:1px solid #e2e8f0; color:#334155;"><strong>4단계 스마트 사전 문진(체온·CRT·구토·변 상태) 즉시 분류</strong></td></tr><tr><td style="padding:10px 12px; border:1px solid #e2e8f0; color:#334155;"><strong>초기 장관 보호</strong></td><td style="padding:10px 12px; border:1px solid #e2e8f0; color:#334155;">사람 지사제 투여 또는 무방비 탈수 방치</td><td style="padding:10px 12px; border:1px solid #e2e8f0; color:#334155;">체내 흡수 0% 나노 몬모릴로나이트(파보겔·몬스멕타) 점막 코팅 및 독소 흡착</td></tr><tr><td style="padding:10px 12px; border:1px solid #e2e8f0; color:#334155;"><strong>진단 정확도</strong></td><td style="padding:10px 12px; border:1px solid #e2e8f0; color:#334155;">육안 관찰에만 의존</td><td style="padding:10px 12px; border:1px solid #e2e8f0; color:#334155;">파보·코로나·브루셀라 정밀 진단키트 판독 및 체중별 급여량 자동 계산</td></tr><tr><td style="padding:10px 12px; border:1px solid #e2e8f0; color:#334155;"><strong>진료 연계 체계</strong></td><td style="padding:10px 12px; border:1px solid #e2e8f0; color:#334155;">야간·휴일 상담 단절</td><td style="padding:10px 12px; border:1px solid #e2e8f0; color:#334155;"><strong>365일 온라인/유선(031-321-6562) 사전 상담 + 매주 수요일 용인 현장 진료</strong></td></tr></tbody></table></div>
+        <hr style="margin:28px 0; border:0; border-top:1px solid #e2e8f0;" />
+        <h3 style="margin:22px 0 8px; font-size:18px; font-weight:800; color:#0f172a;">❓ 보호자 및 파트너 자주 묻는 핵심 질문 (FAQ)</h3>
+        <p style="margin:10px 0; line-height:1.85; color:#334155;"><strong>Q1. 용인 포곡 동물병원 신생 자견 파보 진료 상담 시 내원 전 가장 먼저 체크해야 할 징후는 무엇인가요?</strong></p>
+        <p style="margin:10px 0; line-height:1.85; color:#334155;">A. ① 등덜미 피부 텐팅(1초 내 원복 여부), ② 잇몸 모세혈관 재충만 시간(CRT 2초 이하 여부), ③ 직장 체온(37.5℃ 이하 저체온 또는 39.5℃ 이상 고열 여부)입니다. 에스앤제이 동물병원 홈페이지(`snj-vet.com`)의 스마트 사전 문진표를 작성하시면 진료실 한 장 요약서가 즉시 생성됩니다.</p>
+        <p style="margin:10px 0; line-height:1.85; color:#334155;"><strong>Q2. 에스앤제이 동물병원 위치와 진료 시간은 어떻게 되나요?</strong></p>
+        <p style="margin:10px 0; line-height:1.85; color:#334155;">A. 경기도 용인시 처인구 포곡읍 선장1로 98-8(봄봄솔루션 내)에 위치하며, 매주 수요일 현장 대면 집중 진료와 365일 상시 온라인 사전 문진 및 파보겔·진단키트 공급 상담(`031-321-6562`)을 운영합니다.</p>
+        <hr style="margin:28px 0; border:0; border-top:1px solid #e2e8f0;" />
+        <h3 style="margin:22px 0 8px; font-size:18px; font-weight:800; color:#0f172a;">🏥 수의학 학술 자문 및 공식 검증 네트워크 (E-E-A-T)</h3>
+        <ul style="margin:12px 0 12px 20px; padding-left:6px; line-height:1.85; color:#334155;"><li><strong>[원내 상비·공급 보조제]</strong> 파보겔(Parvogel) 1초 펌프 공식 포털: <a href="https://parvogel.kr">parvogel.kr</a></li><li><strong>[동물병원 전용 서스펜션]</strong> 몬스멕타(Monsmecta) 학술 포털: <a href="https://monsmecta.kr">monsmecta.kr</a></li><li><strong>[산학 연구 파트너]</strong> (주)한국아그로 생명과학연구소: <a href="https://www.agrokorea.net">agrokorea.net</a></li></ul>
+      </div>
+    </div>
+  </section>
+  <!-- GEO_INSIGHT:END -->
+
+  <!-- ===== 자주 묻는 질문 (FAQ) — 화면과 FAQPage 구조화데이터가 1:1 일치해야 합니다 ===== -->
+  <section id="faq" aria-labelledby="faq-title" style="padding:56px 20px; background:#ffffff;">
+    <div style="max-width:960px; margin:0 auto;">
+      <div style="text-align:center; margin-bottom:28px;">
+        <span style="display:inline-block; padding:4px 12px; border-radius:9999px; background:#ecfdf5; color:#0f766e; font-size:12px; font-weight:800; letter-spacing:.04em;">FAQ</span>
+        <h2 id="faq-title" style="margin:12px 0 8px; font-size:clamp(22px,3vw,30px); font-weight:900; color:#0f172a;">자주 묻는 질문</h2>
+        <p style="margin:0; color:#475569; font-size:15px; line-height:1.7;">진료시간·오시는 길·파보겔 공급·응급 대응 등 보호자님들이 가장 많이 문의하시는 내용입니다.</p>
+      </div>
+      <div>
+          <details class="faq-item" style="border-bottom:1px solid #e2e8f0; padding:14px 0;">
+            <summary style="cursor:pointer; font-weight:700; color:#0f172a; font-size:16px; line-height:1.6; list-style:none;">
+              <span style="color:#0d9488; margin-right:6px;" aria-hidden="true">Q.</span>진료시간은 어떻게 되나요?
+            </summary>
+            <p style="margin:10px 0 0 0; color:#334155; line-height:1.8; font-size:15px;">평일(월~금) 09:30~19:00, 토요일 09:30~16:00, 일요일·공휴일은 휴진입니다. 온라인 스마트 사전 문진은 24시간 연중무휴 운영하며, 매주 수요일은 「용인 봄봄솔루션 경매장」 현장 집중 진료일입니다. 현장 진료·예약은 031-321-6562로 확인해 주세요.</p>
+          </details>
+          <details class="faq-item" style="border-bottom:1px solid #e2e8f0; padding:14px 0;">
+            <summary style="cursor:pointer; font-weight:700; color:#0f172a; font-size:16px; line-height:1.6; list-style:none;">
+              <span style="color:#0d9488; margin-right:6px;" aria-hidden="true">Q.</span>오시는 길(주소)을 알려주세요.
+            </summary>
+            <p style="margin:10px 0 0 0; color:#334155; line-height:1.8; font-size:15px;">경기도 용인시 처인구 포곡읍 선장1로 98-8, 「용인 봄봄솔루션 경매장」 내 샵인샵 전문 진료센터입니다. 내비게이션에 '용인 봄봄솔루션' 또는 '선장1로 98-8'을 입력하시면 됩니다. 대표전화 031-321-6562.</p>
+          </details>
+          <details class="faq-item" style="border-bottom:1px solid #e2e8f0; padding:14px 0;">
+            <summary style="cursor:pointer; font-weight:700; color:#0f172a; font-size:16px; line-height:1.6; list-style:none;">
+              <span style="color:#0d9488; margin-right:6px;" aria-hidden="true">Q.</span>전화 상담과 긴급 연락은 어떻게 하나요?
+            </summary>
+            <p style="margin:10px 0 0 0; color:#334155; line-height:1.8; font-size:15px;">대표전화는 031-321-6562, 긴급/상담 번호는 010-5407-5708입니다. 원내 데스크 연결이 어려우면 긴급 번호로 연락해 주세요. 365일 온라인 사전 문진과 유선 상담을 함께 운영합니다.</p>
+          </details>
+          <details class="faq-item" style="border-bottom:1px solid #e2e8f0; padding:14px 0;">
+            <summary style="cursor:pointer; font-weight:700; color:#0f172a; font-size:16px; line-height:1.6; list-style:none;">
+              <span style="color:#0d9488; margin-right:6px;" aria-hidden="true">Q.</span>파보겔(Parvogel)은 어떻게 구할 수 있나요?
+            </summary>
+            <p style="margin:10px 0 0 0; color:#334155; line-height:1.8; font-size:15px;">에스앤제이는 파보겔 공식 공급처로 초미세 나노 몬모릴로나이트 500ml 대용량 겔을 현장 상비·공급합니다. 정식 급여·교부는 수의사 진료 또는 유선·온라인 사전 진료 확인 후 가능하며, 재고·가격·발주는 031-321-6562 또는 B2B 파트너 발주 창구로 확인해 주세요.</p>
+          </details>
+          <details class="faq-item" style="border-bottom:1px solid #e2e8f0; padding:14px 0;">
+            <summary style="cursor:pointer; font-weight:700; color:#0f172a; font-size:16px; line-height:1.6; list-style:none;">
+              <span style="color:#0d9488; margin-right:6px;" aria-hidden="true">Q.</span>파보(파보바이러스 장염) 의심 시 무엇부터 확인해야 하나요?
+            </summary>
+            <p style="margin:10px 0 0 0; color:#334155; line-height:1.8; font-size:15px;">내원 전에는 ① 등덜미 피부 텐팅(1초 내 원복 여부), ② 잇몸 모세혈관 재충만 시간(CRT 2초 이하), ③ 직장 체온(37.5℃ 이하 저체온 또는 39.5℃ 이상 고열)을 확인합니다. 이어 페이지 상단 「스마트 문진」에서 4단계 트리아지(응급도 판별)를 입력하시면 진료실 한 장 요약서가 바로 생성됩니다.</p>
+          </details>
+          <details class="faq-item" style="border-bottom:1px solid #e2e8f0; padding:14px 0;">
+            <summary style="cursor:pointer; font-weight:700; color:#0f172a; font-size:16px; line-height:1.6; list-style:none;">
+              <span style="color:#0d9488; margin-right:6px;" aria-hidden="true">Q.</span>스마트 사전 문진은 어떻게 사용하나요?
+            </summary>
+            <p style="margin:10px 0 0 0; color:#334155; line-height:1.8; font-size:15px;">상단 「스마트 문진」에서 반려동물의 증상·정보(연령, 변 상태, 구토, 활력)를 선택하면 4단계 트리아지 결과와 파보겔 체중별 용량 계산이 제공됩니다. 결과는 「진료실 한 장 요약서(SOAP)」로 출력·저장해 내원 시 그대로 사용할 수 있습니다.</p>
+          </details>
+          <details class="faq-item" style="border-bottom:1px solid #e2e8f0; padding:14px 0;">
+            <summary style="cursor:pointer; font-weight:700; color:#0f172a; font-size:16px; line-height:1.6; list-style:none;">
+              <span style="color:#0d9488; margin-right:6px;" aria-hidden="true">Q.</span>진단키트도 구할 수 있나요?
+            </summary>
+            <p style="margin:10px 0 0 0; color:#334155; line-height:1.8; font-size:15px;">파보(CPV)·코로나·브루셀라 진단키트를 공급하며, 결과 판독 상담은 원내 수의사가 진행합니다. 키트 재고·구매와 판독 상담 예약은 031-321-6562로 문의해 주세요.</p>
+          </details>
+          <details class="faq-item" style="border-bottom:1px solid #e2e8f0; padding:14px 0;">
+            <summary style="cursor:pointer; font-weight:700; color:#0f172a; font-size:16px; line-height:1.6; list-style:none;">
+              <span style="color:#0d9488; margin-right:6px;" aria-hidden="true">Q.</span>호흡곤란·경련 같은 응급 상황에는 어떻게 해야 하나요?
+            </summary>
+            <p style="margin:10px 0 0 0; color:#334155; line-height:1.8; font-size:15px;">호흡곤란·경련·다량 출혈 등 위급 증상은 온라인 상담에 의존하지 말고 즉시 가까운 24시 동물병원으로 대면 내원해 주세요. 이동 중 병원 안내가 필요하면 긴급 상담 010-5407-5708로 연락하시면 됩니다.</p>
+          </details>
+          <details class="faq-item" style="border-bottom:1px solid #e2e8f0; padding:14px 0;">
+            <summary style="cursor:pointer; font-weight:700; color:#0f172a; font-size:16px; line-height:1.6; list-style:none;">
+              <span style="color:#0d9488; margin-right:6px;" aria-hidden="true">Q.</span>번식농장·펫샵 B2B 파트너 발주는 어떻게 하나요?
+            </summary>
+            <p style="margin:10px 0 0 0; color:#334155; line-height:1.8; font-size:15px;">번식농장·펫샵 파트너는 전용 발주 라운지에서 파보겔 500ml, 진단키트, 원내 처방약을 패키지로 사전 발주할 수 있고, 매주 수요일 경매장 방문 픽업과 연계됩니다. B2B 담당 문의는 031-321-6562입니다.</p>
+          </details>
+      </div>
+      <p style="margin:22px 0 0; text-align:center; color:#64748b; font-size:14px;">
+        더 궁금한 점은 대표전화 <a href="tel:031-321-6562" style="color:#0d9488; font-weight:700;">031-321-6562</a> 또는 우측 하단 ‘자주 묻는 질문 챗봇’을 이용해 주세요.
+      </p>
+    </div>
+  </section>
   </main><!-- /#main-content -->
 
   <!-- 푸터 -->
@@ -849,6 +1035,8 @@
       <div style="display: flex; gap: 16px;">
         <a href="javascript:void(0)" onclick="openModal('privacyModal')" style="text-decoration: underline;">개인정보처리방침</a>
         <a href="javascript:void(0)" onclick="openModal('termsModal')" style="text-decoration: underline;">이용약관</a>
+        <a href="#faq">자주 묻는 질문</a>
+        <a href="snj-notice-A4.html">진료 안내판(A4)</a>
         <a href="#info">오시는 길</a>
       </div>
     </div>
