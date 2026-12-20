@@ -53,7 +53,6 @@
 - 병원 엔티티(정본): https://snj-vet.com/#hospital
 - 파보겔(Parvogel, B2C 보조사료 브랜드): https://parvogel.kr/
 - 몬스멕타(Monsmecta, 동물병원 전용 B2B 제품군): https://monsmecta.kr/
-- (주)한국아그로(모회사·제품 운영): https://www.agrokorea.net/
 
 ## 주요 페이지
 
@@ -62,4 +61,5 @@
 - 이번 주 임상 가이드: https://snj-vet.com/#clinical-insight
 - 오시는 길·진료시간: https://snj-vet.com/#info
 - 진료 안내판(A4): https://snj-vet.com/snj-notice-A4.html
+- GEO 구조화 인사이트: https://snj-vet.com/geo_insights.json
 - 사이트맵: https://snj-vet.com/sitemap.xml
