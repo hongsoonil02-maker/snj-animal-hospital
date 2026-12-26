@@ -33,6 +33,7 @@ END = "<!-- GEO_INSIGHT:END -->"
 def inline(text: str) -> str:
     text = html.escape(text, quote=False)
     text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
+    text = re.sub(r"`([^`]+)`", r'<code style="padding:1px 5px; border-radius:4px; background:#f1f5f9; font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:0.95em;">\1</code>', text)
     text = re.sub(r"\[([^\]]+)\]\((https?://[^\s)]+)\)", r'<a href="\2">\1</a>', text)
     return text
 
